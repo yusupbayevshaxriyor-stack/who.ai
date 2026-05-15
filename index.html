@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WHOSHAX WORLD</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- LOADING -->
+
+<div class="loader">
+
+<h1>WHOSHAX WORLD</h1>
+
+<p>LOADING SYSTEM...</p>
+
+</div>
+
+<!-- MATRIX -->
+
+<canvas id="matrix"></canvas>
+
+<!-- HEADER -->
+
+<header>
+
+<div class="logo">
+WHOSHAX
+</div>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#programming">Programming</a>
+<a href="#games">Games</a>
+<a href="#boxing">Boxing</a>
+<a href="#skills">Skills</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="heroContent">
+
+<h1>
+WELCOME TO
+<span>WHOSHAX WORLD</span>
+</h1>
+
+<p>
+Cyberpunk Developer • Gamer • Boxer
+</p>
+
+<button onclick="scrollToSection()">
+ENTER SYSTEM
+</button>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+
+<div class="title">
+ABOUT ME
+</div>
+
+<div class="aboutContainer">
+
+<div class="aboutCard">
+
+<h2>WHO IS WHOSHAX?</h2>
+
+<p>
+
+Men 14 yoshli dasturchi va gamerman.
+Cyberpunk style, hacker design va zamonaviy texnologiyalarni yaxshi ko‘raman.
+
+Frontend development, animatsiyalar va katta web saytlar yaratish bilan shug‘ullanaman.
+
+</p>
+
+</div>
+
+<div class="aboutCard">
+
+<h2>MY DREAM</h2>
+
+<p>
+
+Kelajakda professional developer bo‘lish va katta cyberpunk projectlar yaratish.
+
+AI, Game Development va Web Security sohalariga qiziqaman.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PROGRAMMING -->
+
+<section class="programming" id="programming">
+
+<div class="title">
+PROGRAMMING
+</div>
+
+<div class="cards">
+
+<div class="card">
+
+<h2>HTML</h2>
+
+<p>
+HTML sayt skeleti hisoblanadi.
+</p>
+
+<button onclick="openModal('html')">
+Read More
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>CSS</h2>
+
+<p>
+CSS saytga dizayn va animatsiya beradi.
+</p>
+
+<button onclick="openModal('css')">
+Read More
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>JAVASCRIPT</h2>
+
+<p>
+JavaScript saytni harakatlantiradi.
+</p>
+
+<button onclick="openModal('js')">
+Read More
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>PYTHON</h2>
+
+<p>
+Python bilan o‘yin va botlar yaratiladi.
+</p>
+
+<button onclick="openModal('python')">
+Read More
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- GAMES -->
+
+<section class="games" id="games">
+
+<div class="title">
+GAME WORLD
+</div>
+
+<div class="gameGrid">
+
+<div class="gameCard">
+
+<h2>Minecraft</h2>
+
+<p>
+Creative building game.
+</p>
+
+</div>
+
+<div class="gameCard">
+
+<h2>Cyberpunk</h2>
+
+<p>
+Futuristic action game.
+</p>
+
+</div>
+
+<div class="gameCard">
+
+<h2>GTA V</h2>
+
+<p>
+Open world legendary game.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BOXING -->
+
+<section class="boxing" id="boxing">
+
+<div class="title">
+BOXING
+</div>
+
+<div class="boxingContainer">
+
+<div class="boxingText">
+
+<h2>FIGHTER MODE</h2>
+
+<p>
+
+Boks sporti kuch, tezlik va intizom beradi.
+WHOSHAX boxing training bilan ham shug‘ullanadi.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills" id="skills">
+
+<div class="title">
+SKILLS
+</div>
+
+<div class="skill">
+
+<p>HTML</p>
+
+<div class="bar">
+<div class="fill html"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<p>CSS</p>
+
+<div class="bar">
+<div class="fill css"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<p>JavaScript</p>
+
+<div class="bar">
+<div class="fill js"></div>
+</div>
+
+</div>
+
+<div class="skill">
+
+<p>Gaming</p>
+
+<div class="bar">
+<div class="fill gaming"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- GALLERY -->
+
+<section class="gallery" id="gallery">
+
+<div class="title">
+GALLERY
+</div>
+
+<div class="galleryGrid">
+
+<div class="galleryItem"></div>
+<div class="galleryItem"></div>
+<div class="galleryItem"></div>
+<div class="galleryItem"></div>
+
+</div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+<div class="title">
+CONTACT
+</div>
+
+<div class="contactBox">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Your Email">
+
+<textarea placeholder="Your Message"></textarea>
+
+<button>
+SEND MESSAGE
+</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h2>WHOSHAX WORLD</h2>
+
+<p>
+Cyberpunk Future Website
+</p>
+
+</footer>
+
+<!-- MODAL -->
+
+<div class="modal" id="modal">
+
+<div class="modalContent">
+
+<span class="close" onclick="closeModal()">
+×
+</span>
+
+<div id="modalText"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
